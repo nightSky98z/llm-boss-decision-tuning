@@ -1,0 +1,4 @@
+*.calls.jsonl
+__pycache__/
+付録用ソース/results/
+付録用ソース/real/results/
